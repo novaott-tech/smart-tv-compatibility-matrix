@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-14",
+  "source": "https://novaott.tech/iptv-compatible/",
+  "license": "MIT",
+  "disclaimer": "Media player app compatibility reference only. No playlists, channels, or content providers.",
+  "platforms": [
+    {
+      "id": "samsung-tizen",
+      "name": "Samsung Smart TV (2015+)",
+      "os": "Tizen",
+      "store": "Smart Hub (Apps)",
+      "players": [
+        { "name": "HotPlayer", "status": "supported", "method": "Smart Hub" },
+        { "name": "SmartOne IPTV", "status": "supported", "method": "Smart Hub" },
+        { "name": "IBO Player", "status": "caveat", "method": "Removed from Smart Hub on many models in late 2026" },
+        { "name": "Smarters Pro", "status": "caveat", "method": "Official USB package (30-day cycle); store version pending" },
+        { "name": "SS IPTV", "status": "caveat", "method": "USB only (2015-2019 models)" },
+        { "name": "TiviMate", "status": "unsupported", "method": "Android only" },
+        { "name": "Televizo", "status": "unsupported", "method": "Android only" }
+      ]
+    },
+    {
+      "id": "samsung-orsay",
+      "name": "Samsung Smart TV (pre-2015)",
+      "os": "Orsay",
+      "store": "USB / Developer mode",
+      "players": [
+        { "name": "SmartOne IPTV", "status": "supported", "method": "Developer mode or USB (2012-2015)" },
+        { "name": "SS IPTV", "status": "supported", "method": "Official Orsay USB archive (2012-2015)" },
+        { "name": "TiviMate", "status": "unsupported", "method": "Android only" },
+        { "name": "Televizo", "status": "unsupported", "method": "Android only" }
+      ]
+    },
+    {
+      "id": "lg-webos",
+      "name": "LG Smart TV",
+      "os": "webOS / NetCast",
+      "store": "LG Content Store / LG Apps",
+      "players": [
+        { "name": "IBO Player", "status": "supported", "method": "LG Apps (webOS)" },
+        { "name": "SmartOne IPTV", "status": "supported", "method": "LG Apps (webOS 1.0 to 25)" },
+        { "name": "HotPlayer", "status": "supported", "method": "LG Apps (webOS)" },
+        { "name": "SS IPTV", "status": "supported", "method": "LG Apps (NetCast 2012 to webOS 25, M3U only)" },
+        { "name": "Smarters Pro", "status": "unsupported", "method": "Listed as Coming soon by publisher" },
+        { "name": "TiviMate", "status": "unsupported", "method": "Android only" }
+      ]
+    },
+    {
+      "id": "android-tv",
+      "name": "Android TV / Google TV",
+      "os": "Android TV / Google TV",
+      "store": "Google Play (+ Downloader)",
+      "players": [
+        { "name": "TiviMate", "status": "supported", "method": "Google Play or Downloader 272483" },
+        { "name": "Smarters Pro", "status": "supported", "method": "Google Play" },
+        { "name": "SmartOne IPTV", "status": "supported", "method": "Google Play" },
+        { "name": "IBO Player", "status": "supported", "method": "Google Play or Downloader 1171959" },
+        { "name": "Televizo", "status": "supported", "method": "Google Play or Downloader 474318" },
+        { "name": "HotPlayer", "status": "supported", "method": "Downloader 395800" },
+        { "name": "VLC", "status": "supported", "method": "Google Play (M3U / network streams)" }
+      ]
+    },
+    {
+      "id": "fire-os",
+      "name": "Amazon Fire TV (Fire OS)",
+      "os": "Fire OS",
+      "store": "Amazon Appstore (+ Downloader)",
+      "players": [
+        { "name": "IBO Player", "status": "supported", "method": "Amazon Appstore or Downloader 1171959" },
+        { "name": "SmartOne IPTV", "status": "supported", "method": "Amazon Appstore (Fire OS 5+)" },
+        { "name": "TiviMate", "status": "supported", "method": "Downloader 272483" },
+        { "name": "HotPlayer", "status": "supported", "method": "Downloader 395800" },
+        { "name": "Televizo", "status": "supported", "method": "Downloader 474318" },
+        { "name": "Smarters Pro", "status": "caveat", "method": "No official Fire TV method published by vendor" }
+      ]
+    },
+    {
+      "id": "vega-os",
+      "name": "Amazon Fire TV Stick 2026 (Vega OS)",
+      "os": "Vega OS",
+      "store": "Amazon Appstore only",
+      "players": [
+        { "name": "TiviMate", "status": "unsupported", "method": "Downloader sideloading unavailable on Vega OS" },
+        { "name": "Televizo", "status": "unsupported", "method": "Downloader sideloading unavailable on Vega OS" },
+        { "name": "HotPlayer", "status": "unsupported", "method": "Downloader sideloading unavailable on Vega OS" }
+      ]
+    },
+    {
+      "id": "hisense-vidaa",
+      "name": "Hisense / Toshiba / Brandt",
+      "os": "VIDAA",
+      "store": "VIDAA App Store",
+      "players": [
+        { "name": "HotPlayer", "status": "supported", "method": "VIDAA App Store" },
+        { "name": "SmartOne IPTV", "status": "supported", "method": "VIDAA App Store" },
+        { "name": "IBO Player", "status": "unsupported", "method": "No official VIDAA build" },
+        { "name": "Smarters Pro", "status": "unsupported", "method": "No official VIDAA build" },
+        { "name": "TiviMate", "status": "unsupported", "method": "Android only" },
+        { "name": "SS IPTV", "status": "unsupported", "method": "No official VIDAA build" }
+      ]
+    },
+    {
+      "id": "apple-tv",
+      "name": "Apple TV",
+      "os": "tvOS",
+      "store": "App Store",
+      "players": [
+        { "name": "Smarters Pro", "status": "supported", "method": "App Store (Tech Smarters)" },
+        { "name": "HotPlayer", "status": "supported", "method": "App Store" },
+        { "name": "IBO Player", "status": "caveat", "method": "Verify exact publisher on App Store (lookalike apps exist)" },
+        { "name": "TiviMate", "status": "unsupported", "method": "Android only" }
+      ]
+    },
+    {
+      "id": "freebox",
+      "name": "Freebox Player TV (France)",
+      "os": "Android TV (Pop / Ultra / mini 4K) or FreeStore (Delta / Revolution)",
+      "store": "Google Play or FreeStore",
+      "players": [
+        { "name": "Android TV players", "status": "supported", "method": "Google Play on Freebox Pop, Ultra (Player TV Free 4K), mini 4K" },
+        { "name": "Delta / Revolution", "status": "unsupported", "method": "FreeStore only (no Google Play); use Smart TV or HDMI box" }
+      ]
+    }
+  ]
+}
